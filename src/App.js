@@ -1,23 +1,24 @@
-import logo from './logo.svg';
 import './App.css';
-
+import Chat from './components/Chat';
+import './components/Navbar'
+import Navbar from './components/Navbar';
+import Response from './components/Response';
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div>
+      <div className='wrapper'>
+        <Navbar/>
+        <div className='chat-response'>
+          <div className='chat'>
+            <Chat/>
+          </div>
+          <div className='response'>
+            <Response/>
+          </div>
+        </div>
+
+      </div>
+
     </div>
   );
 }
